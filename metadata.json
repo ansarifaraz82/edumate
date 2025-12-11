@@ -1,0 +1,5 @@
+{
+  "name": "EduMate",
+  "description": "A smart study companion that allows students to generate study materials using AI and save them for offline access.",
+  "requestFramePermissions": []
+}
